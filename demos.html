@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos | Akash Debnath</title>
+<meta name="description" content="Akash Debnath is a PhD student at Photomedicine Labs, University of Waterloo, building optical systems that image living blood vessels. Two interactive demos: OCT and blood absorption.">
+<meta property="og:title" content="Akash Debnath | Retinal and vascular imaging">
+<meta property="og:description" content="PhD student at Photomedicine Labs, University of Waterloo, building optical systems that image living blood vessels, in the eye and beyond.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1016'/%3E%3Cpath d='M16 4v24M4 16h24' stroke='%23ff5fa8' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-name" href="index.html#top">Akash Debnath</a>
+  <nav aria-label="Main">
+    <a href="index.html#research">Research</a>
+    <a href="index.html#publications">Publications</a>
+    <a href="index.html#education">Education</a>
+    <a href="index.html#experience">Experience</a>
+    <a href="index.html#notes">Notes</a>
+  </nav>
+</header>
+
+<main id="main">
+<section>
+  <h1>Demos</h1>
+  <p>Two small tools that explain the ideas behind <a href="index.html#research">my research</a>.</p>
+</section>
+<section id="oct">
+  <h2>How OCT sees depth</h2>
+  <p>OCT times the faint reflections coming back from each depth. Blood vessels show up inside the layers of the retina and cast shadows on everything beneath them. This scan is simulated.</p>
+  <figure class="panel panel-dark">
+        <figcaption class="panel-title">Slide across the retina to read its depth profile</figcaption>
+        <div class="oct">
+          <div class="oct-scan">
+            <canvas id="bscan" width="760" height="440" role="img" aria-label="Simulated OCT cross-section of a retina: bright and dark layers dip at the fovea, with shadows under blood vessels"></canvas>
+            <span class="oct-line" aria-hidden="true"></span>
+            <input type="range" id="scan" min="0" max="759" value="236" aria-label="Position across the retina">
+          </div>
+          <canvas id="ascan" width="200" height="440" role="img" aria-label="Reflected light at each depth for the chosen position"></canvas>
+        </div>
+        <div class="oct-labels"><span>Cross-section</span><span>Reflected light</span></div>
+        <p class="fig-note" id="oct-note" aria-live="polite"></p>
+      </figure>
+</section>
+<section id="oxygen">
+  <h2>How oxygen changes blood</h2>
+  <p>Blood absorbs near-infrared light differently depending on how much oxygen it carries. Comparing two wavelengths is what makes measuring oxygen possible.</p>
+  <figure class="panel">
+        <figcaption class="panel-title">How blood absorbs near-infrared light, with and without oxygen</figcaption>
+        <div class="legend"><span><i class="k-oxy"></i>With oxygen (HbO₂)</span><span><i class="k-deoxy"></i>Without oxygen (Hb)</span></div>
+        <div id="hb" class="chart"></div>
+        <details class="data"><summary>Show the numbers</summary><div id="hb-table"></div></details>
+        <p class="fig-note">Molar absorption, cm⁻¹/M. Data: S. Prahl, <a href="https://omlc.org/spectra/hemoglobin/summary.html">Oregon Medical Laser Center</a>.</p>
+      </figure>
+</section>
+</main>
+
+<footer id="contact">
+  <p><a href="mailto:akash.debnath@uwaterloo.ca">akash.debnath@uwaterloo.ca</a><br>Photomedicine Labs, Systems Design Engineering, University of Waterloo, Ontario, Canada</p>
+  <p>© 2026 Akash Debnath</p>
+</footer>
+
+<script src="js/demos.js?v=5"></script>
+</body>
+</html>

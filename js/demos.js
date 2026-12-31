@@ -2,17 +2,6 @@
 const HB_OXY = [290, 314, 348, 390, 446, 518, 586, 650, 710, 756, 816, 864, 916, 974, 1022, 1058, 1092, 1128, 1154, 1178, 1198, 1214, 1224, 1222, 1214, 1204, 1186, 1162, 1128, 1080, 1024];
 const HB_DEOXY = [1794.28, 1540.48, 1325.88, 1102.2, 1115.88, 1405.24, 1548.52, 1311.88, 1075.44, 890.8, 761.72, 717.08, 693.76, 693.04, 692.36, 691.32, 694.32, 705.84, 726.44, 743.6, 761.84, 774.56, 777.36, 763.84, 693.44, 602.24, 525.56, 429.32, 359.656, 283.22, 206.784];
 
-// ---------- Hero: slide between a retina photo and its vessel map ----------
-(function () {
-  const box = document.querySelector(".compare"), slider = document.getElementById("split");
-  function set() {
-    box.style.setProperty("--split", slider.value + "%");
-    box.querySelector(".tag-l").hidden = slider.value < 16; box.querySelector(".tag-r").hidden = slider.value > 84;
-    slider.setAttribute("aria-valuetext", `${Math.round(slider.value)}% photo, ${Math.round(100 - slider.value)}% blood vessels`);
-  }
-  slider.addEventListener("input", set); set();
-})();
-
 // ---------- OCT: a simulated retinal cross-section and the depth profile under the line ----------
 (function () {
   const W = 760, H = 440, FOVEA = 430, img = new Float32Array(W * H);

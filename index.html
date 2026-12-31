@@ -8,56 +8,36 @@
 <meta property="og:title" content="Akash Debnath | Retinal and vascular imaging">
 <meta property="og:description" content="PhD student at Photomedicine Labs, University of Waterloo, building optical systems that image living blood vessels, in the eye and beyond.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0e1016">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1016'/%3E%3Cpath d='M16 4v24M4 16h24' stroke='%23ff5fa8' stroke-width='5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="bar">
   <a class="bar-name" href="#top">Akash Debnath</a>
-  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu" aria-label="Main">
+  <nav aria-label="Main">
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
-    <a href="#path">Path</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
     <a href="#notes">Notes</a>
-    <a href="#contact">Contact</a>
-    <a class="bar-cv" href="assets/Akash_Debnath_CV.pdf">CV (PDF)</a>
   </nav>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
-  <div class="compare">
-    <img src="assets/images/retina-vessels.jpg" width="2200" height="1021" alt="Map of the blood vessels in the same retina, pale branches on a dark background">
-    <img class="compare-top" src="assets/images/retina-photo.jpg" width="2200" height="1021" alt="Colour photograph of a human retina, with vessels spreading from the bright optic disc">
-    <span class="compare-line"></span>
-    <span class="tag tag-l">Retina photo</span><span class="tag tag-r">Its blood vessels</span>
-    <input type="range" id="split" min="0" max="100" step="0.5" value="50" autocomplete="off" aria-label="Slide between the retina photo and its blood vessels">
-  </div>
-  <div class="hero-text">
+<section class="intro" id="top">
+  <img src="assets/photos/portrait.jpg" width="720" height="900" alt="Akash Debnath outside the engineering building at the University of Waterloo">
+  <div>
     <h1>Akash Debnath</h1>
-    <div>
-      <p class="lead">I build optical systems that image living blood vessels, in the eye and beyond.</p>
-      <p>PhD student at Photomedicine Labs, University of Waterloo.</p>
-      <p class="fig-note">Above: a photograph of a human retina, and the blood vessels picked out of that same photograph by image processing. Drag to compare. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fundus-photograph-left.jpg">Dr. Stephan Kaut’s eye clinic</a>, CC0.</p>
-    </div>
-  </div>
-</section>
-
-<section class="about wrap" id="about">
-  <figure class="portrait"><img src="assets/photos/portrait.jpg" width="720" height="900" alt="Akash Debnath outside the engineering building at the University of Waterloo"></figure>
-  <div class="about-text">
-    <h2>The eye is a window onto our blood vessels</h2>
-    <p>Nowhere else in the body can you see small arteries and veins directly, without surgery. Their shape and the oxygen they carry can say a lot about the health of the eye, and of the person.</p>
-    <p>I’m a PhD student in Systems Design Engineering at Waterloo, working with <a href="https://uwaterloo.ca/systems-design-engineering/profile/phajirez">Prof. Parsin Haji Reza</a> on ocular and vascular imaging. My own project is near-infrared imaging of the retina and blood vessels, with the long-term goal of measuring the oxygen that blood carries. I also work with a colleague on optical coherence tomography (OCT).</p>
-    <p>I came to this field from physics, by way of building optical microscopes at IIT (BHU) in Varanasi.</p>
+    <p class="role">PhD student at Photomedicine Labs, University of Waterloo</p>
+    <p>I build optical systems that image living blood vessels, in the eye and beyond. I work with <a href="https://uwaterloo.ca/systems-design-engineering/profile/phajirez">Prof. Parsin Haji Reza</a>, and came to this field from physics.</p>
     <ul class="links">
+      <li><a href="assets/Akash_Debnath_CV.pdf">CV (PDF)</a></li>
+      <li><a href="mailto:akash.debnath@uwaterloo.ca">Email</a></li>
       <li><a href="https://scholar.google.com/citations?user=R5JOtkkAAAAJ">Google Scholar</a></li>
       <li><a href="https://orcid.org/0009-0007-4188-4825">ORCID</a></li>
       <li><a href="https://www.linkedin.com/in/akash-debnath22/">LinkedIn</a></li>
@@ -66,103 +46,74 @@
   </div>
 </section>
 
-<section class="research" id="research">
-  <div class="wrap">
-    <h2 class="section-title">Research</h2>
-
-    <p class="intro">At Photomedicine Labs I work on ways to see blood vessels with light alone: where they are, how they are built, and eventually how much oxygen they carry.</p>
-
-    <article class="story">
-      <div class="story-text">
-        <h3>Near-infrared retinal and vessel imaging</h3>
-        <p class="where">My PhD project</p>
-        <p>I’m developing near-infrared imaging of the retina and of blood vessels. This light travels deeper into the body than visible light, and people barely notice it, so it is well suited to seeing vessels.</p>
-        <p>It is also sensitive to oxygen: blood absorbs these wavelengths differently depending on how much it carries. Turning that difference into a reliable map of oxygen saturation is the end goal of my PhD.</p>
-      </div>
-      <figure class="panel">
-        <figcaption class="panel-title">How blood absorbs near-infrared light, with and without oxygen</figcaption>
-        <div class="legend"><span><i class="k-oxy"></i>With oxygen (HbO₂)</span><span><i class="k-deoxy"></i>Without oxygen (Hb)</span></div>
-        <div id="hb" class="chart"></div>
-        <details class="data"><summary>Show the numbers</summary><div id="hb-table"></div></details>
-        <p class="fig-note">Molar absorption, cm⁻¹/M. Data: S. Prahl, <a href="https://omlc.org/spectra/hemoglobin/summary.html">Oregon Medical Laser Center</a>.</p>
-      </figure>
-    </article>
-
-    <article class="story">
-      <div class="story-text">
-        <h3>Seeing depth with OCT</h3>
-        <p class="where">In collaboration with a colleague</p>
-        <p>Optical coherence tomography works like ultrasound, but with light. It times the faint reflections coming back from each depth and builds a cross-section, with nothing touching the body.</p>
-        <p>In the eye it separates the layers of the retina. Blood vessels show up inside those layers, casting shadows on everything beneath them.</p>
-      </div>
-      <figure class="panel panel-dark">
-        <figcaption class="panel-title">Slide across the retina to read its depth profile</figcaption>
-        <div class="oct">
-          <div class="oct-scan">
-            <canvas id="bscan" width="760" height="440" role="img" aria-label="Simulated OCT cross-section of a retina: bright and dark layers dip at the fovea, with shadows under blood vessels"></canvas>
-            <span class="oct-line" aria-hidden="true"></span>
-            <input type="range" id="scan" min="0" max="759" value="236" aria-label="Position across the retina">
-          </div>
-          <canvas id="ascan" width="200" height="440" role="img" aria-label="Reflected light at each depth for the chosen position"></canvas>
-        </div>
-        <div class="oct-labels"><span>Cross-section</span><span>Reflected light</span></div>
-        <p class="fig-note" id="oct-note" aria-live="polite"></p>
-      </figure>
-    </article>
-
-    <div class="earlier">
-      <h3>Earlier work</h3>
-      <dl>
-        <dt>Polarization holographic microscopy</dt>
-        <dd>At IIT (BHU) with <a href="https://iitbhu.ac.in/dept/phy/people/krakeshsinghphy">Prof. Rakesh Kumar Singh</a>, 2024 to 2026. Single-shot microscopes for imaging live cells, described in the <a href="#publications">papers below</a>.</dd>
-        <dt>A review of quantum state tomography</dt>
-        <dd>M.Sc. dissertation at Banaras Hindu University with Prof. Devendra Kumar Mishra, 2024 to 2025.</dd>
-      </dl>
+<section id="research">
+  <h2>Research</h2>
+  <div class="with-figure">
+    <div>
+      <h3>Near-infrared retinal and vessel imaging</h3>
+      <p>Near-infrared light penetrates deeper into tissue than visible light, so it can reach vessels that visible light cannot. The eye barely sees it, which makes imaging more comfortable and avoids the pupil constriction that bright visible light causes.</p>
+      <p>Blood also absorbs near-infrared light differently depending on how much oxygen it carries. The long-term goal is to use this to map oxygen saturation in the vessels.</p>
+      <h3>Optical coherence tomography (OCT)</h3>
+      <p>OCT works like ultrasound, but with light: it builds a cross-section of the retina from faint reflections, with nothing touching the eye.</p>
     </div>
+    <figure>
+      <div class="compare">
+        <img src="assets/images/retina-vessels.jpg" width="2200" height="1021" alt="Map of the blood vessels in the same retina, pale branches on a dark background">
+        <img class="compare-top" src="assets/images/retina-photo.jpg" width="2200" height="1021" alt="Colour photograph of a human retina, with vessels spreading from the bright optic disc">
+        <span class="compare-line"></span>
+        <input type="range" id="split" min="0" max="100" step="0.5" value="50" autocomplete="off" aria-label="Slide between the retina photo and its blood vessels">
+      </div>
+      <figcaption>A retina photo and the blood vessels picked out of it by image processing. Drag to compare. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fundus-photograph-left.jpg">Dr. Stephan Kaut’s eye clinic</a>, CC0.</figcaption>
+    </figure>
   </div>
+  <p>Two <a href="demos.html">interactive demos</a> show how OCT sees depth and how oxygen changes the light that blood absorbs.</p>
+  <h3 class="earlier">Earlier work</h3>
+  <dl>
+        <dt>Polarization Digital Holographic Microscopy (PDHM)</dt>
+        <dd>As a research assistant and project intern at IIT (BHU), I worked with <a href="https://iitbhu.ac.in/dept/phy/people/krakeshsinghphy">Prof. Rakesh Kumar Singh</a> on polarization-resolved microscopes based on digital holography, for live-cell imaging. You can find the details in my <a href="#publications">publications</a>.</dd>
+        <dt>A review of quantum state tomography</dt>
+        <dd>M.Sc. dissertation at Banaras Hindu University with Prof. Devendra Kumar Mishra, 2024 - 2025.</dd>
+      </dl>
 </section>
 
-<section class="wrap pubs" id="publications">
-  <h2 class="section-title">Publications</h2>
+<section id="publications">
+  <h2>Publications</h2>
   <ol class="pub-list" id="pub-list"></ol>
-  <p><a href="https://scholar.google.com/citations?user=R5JOtkkAAAAJ">See all on Google Scholar</a></p>
 </section>
 
-<section class="wrap photos" id="photos" hidden>
-  <h2 class="section-title">In and around the lab</h2>
+<section id="photos" hidden>
+  <h2>In and around the lab</h2>
   <div class="photo-grid" id="photo-grid"></div>
 </section>
 
-<section class="path" id="path">
-  <div class="wrap">
-    <h2 class="section-title">Path</h2>
-    <div class="place">
-      <div><h3>Waterloo</h3><p>Canada, 2026 to now</p></div>
-      <dl>
-        <dt>PhD, Systems Design Engineering</dt><dd>University of Waterloo, Photomedicine Labs. May 2026 to now.</dd>
-        <dt>Teaching Assistant, BME 386</dt><dd>Biomedical Engineering. September 2026 to now.</dd>
-      </dl>
-    </div>
-    <div class="place">
-      <div><h3>Varanasi</h3><p>India, 2023 to 2026</p></div>
-      <dl>
-        <dt>Research Assistant</dt><dd>IIT (BHU). Compact Stokes imaging, polarization analysis tools, and imaging through scattering media. June 2025 to April 2026.</dd>
-        <dt>Project Intern</dt><dd>IIT (BHU). Label-free polarization imaging and the dual field-of-view holographic microscope. April 2024 to May 2025.</dd>
-        <dt>M.Sc. Physics (Spectroscopy)</dt><dd>Banaras Hindu University. CGPA 8.01/10. October 2023 to May 2025.</dd>
-      </dl>
-    </div>
-    <div class="place">
-      <div><h3>Balurghat</h3><p>India, 2020 to 2023</p></div>
-      <dl>
-        <dt>B.Sc. Physics (Honours)</dt><dd>Balurghat College. CGPA 8.33/10. November 2020 to June 2023.</dd>
-      </dl>
-    </div>
-    <p class="members">Member of Optica (since 2024) and SPIE (since 2025).</p>
-  </div>
+<section id="education">
+  <h2>Education</h2>
+  <dl class="dated">
+    <dt>2026 - now</dt><dd><b>PhD, Systems Design Engineering</b><br>Photomedicine Labs, University of Waterloo, Canada</dd>
+    <dt>2023 - 2025</dt><dd><b>M.Sc. Physics (Spectroscopy)</b><br>Banaras Hindu University, Varanasi, India. CGPA 8.01/10.</dd>
+    <dt>2020 - 2023</dt><dd><b>B.Sc. Physics (Honours)</b><br>Balurghat College, India. CGPA 8.33/10.</dd>
+  </dl>
 </section>
 
-<section class="wrap notes" id="notes">
-  <h2 class="section-title">Notes from the optical table</h2>
+<section id="experience">
+  <h2>Experience</h2>
+  <dl class="dated">
+    <dt>Sep 2026 - Dec 2026</dt><dd><b>Teaching Assistant, BME 386</b><br>Biomedical Engineering, University of Waterloo</dd>
+    <dt>Jun 2025 - Apr 2026</dt><dd><b>Research Assistant</b><br>IIT (BHU), Varanasi, India. Compact Stokes imaging, polarization analysis tools, and imaging through scattering media.</dd>
+    <dt>Apr 2024 - May 2025</dt><dd><b>Project Intern</b><br>IIT (BHU), Varanasi. Label-free polarization imaging and the dual field-of-view holographic microscope.</dd>
+  </dl>
+</section>
+
+<section id="memberships">
+  <h2>Memberships</h2>
+  <dl class="dated">
+    <dt>2024 - now</dt><dd><b>Optica</b></dd>
+    <dt>2025 - now</dt><dd><b>SPIE</b></dd>
+  </dl>
+</section>
+
+<section class="notes" id="notes">
+  <h2>Notes from the optical table</h2>
   <details>
     <summary>Relaying an image with mirrors instead of lenses</summary>
     <div>
@@ -190,17 +141,13 @@
 </section>
 </main>
 
-<footer class="contact" id="contact">
-  <div class="wrap">
-    <h2>Working on something similar? Write to me.</h2>
-    <p><a class="mail" href="mailto:akash.debnath@uwaterloo.ca">akash.debnath@uwaterloo.ca</a></p>
-    <p>Photomedicine Labs, Systems Design Engineering<br>University of Waterloo, Ontario, Canada</p>
-    <p class="fine">© 2026 Akash Debnath</p>
-  </div>
+<footer id="contact">
+  <p><a href="mailto:akash.debnath@uwaterloo.ca">akash.debnath@uwaterloo.ca</a><br>Photomedicine Labs, Systems Design Engineering, University of Waterloo, Ontario, Canada</p>
+  <p>© 2026 Akash Debnath</p>
 </footer>
 
-<script src="js/content.js?v=4"></script>
-<script src="js/optics.js?v=4"></script>
-<script src="js/site.js?v=4"></script>
+<script src="js/content.js?v=5"></script>
+<script src="js/compare.js?v=5"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>
