@@ -33,22 +33,21 @@
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="specimen">
-    <canvas id="specimen" role="img" aria-label="Simulated retina: arteries and veins spread from the optic disc and curve around the fovea, changing brightness with wavelength"></canvas>
-    <div class="analyser">
-      <label for="nm">Change the wavelength <output id="nm-out" for="nm">850 nm</output></label>
-      <input type="range" id="nm" min="700" max="1000" value="850">
-      <p id="nm-note">Arteries absorb more</p>
-    </div>
-  </div>
   <div class="hero-text">
     <h1>Akash Debnath</h1>
-    <div>
-      <p class="lead">I build optical systems that image living blood vessels, in the eye and beyond.</p>
-      <p>PhD student at Photomedicine Labs, University of Waterloo.</p>
-      <p class="fig-note">Above: a simulated retina, arteries in red and veins in blue. Brighter vessels absorb more light, with contrast exaggerated. Drag to change the wavelength.</p>
-    </div>
+    <p class="lead">I build optical systems that image living blood vessels, in the eye and beyond.</p>
+    <p>PhD student at Photomedicine Labs, University of Waterloo.</p>
   </div>
+  <figure class="hero-fig">
+    <div class="compare">
+      <img src="assets/images/iris-pars.jpg" width="612" height="520" alt="PARS image: a branching network of blood vessels glowing red on black">
+      <img class="compare-top" src="assets/images/iris-oct.jpg" width="612" height="520" alt="OCT image of the same place: grey tissue in which the largest vessel is only faintly visible">
+      <span class="compare-line"></span>
+      <span class="tag tag-l">OCT</span><span class="tag tag-r">PARS</span>
+      <input type="range" id="split" min="0" max="100" value="50" autocomplete="off" aria-label="Slide between the OCT and PARS images">
+    </div>
+    <figcaption>The same blood vessels in a mouse iris, seen two ways. OCT shows the structure of the tissue. PARS (photoacoustic remote sensing) shows the blood. The yellow line marks the same large vessel in both. Drag to compare. Images from our lab: Hosseinaee et al., <a href="https://doi.org/10.1038/s41598-021-90776-5">Scientific Reports 11, 11466 (2021)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and aligned.</figcaption>
+  </figure>
 </section>
 
 <section class="about wrap" id="about">
