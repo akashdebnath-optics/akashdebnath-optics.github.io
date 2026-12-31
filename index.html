@@ -33,21 +33,21 @@
 
 <main id="main">
 <section class="hero" id="top">
+  <div class="compare">
+    <img src="assets/images/retina-vessels.jpg" width="2200" height="1021" alt="Map of the blood vessels in the same retina, pale branches on a dark background">
+    <img class="compare-top" src="assets/images/retina-photo.jpg" width="2200" height="1021" alt="Colour photograph of a human retina, with vessels spreading from the bright optic disc">
+    <span class="compare-line"></span>
+    <span class="tag tag-l">Retina photo</span><span class="tag tag-r">Its blood vessels</span>
+    <input type="range" id="split" min="0" max="100" step="0.5" value="50" autocomplete="off" aria-label="Slide between the retina photo and its blood vessels">
+  </div>
   <div class="hero-text">
     <h1>Akash Debnath</h1>
-    <p class="lead">I build optical systems that image living blood vessels, in the eye and beyond.</p>
-    <p>PhD student at Photomedicine Labs, University of Waterloo.</p>
-  </div>
-  <figure class="hero-fig">
-    <div class="compare">
-      <img src="assets/images/iris-pars.jpg" width="612" height="520" alt="PARS image: a branching network of blood vessels glowing red on black">
-      <img class="compare-top" src="assets/images/iris-oct.jpg" width="612" height="520" alt="OCT image of the same place: grey tissue in which the largest vessel is only faintly visible">
-      <span class="compare-line"></span>
-      <span class="tag tag-l">OCT</span><span class="tag tag-r">PARS</span>
-      <input type="range" id="split" min="0" max="100" value="50" autocomplete="off" aria-label="Slide between the OCT and PARS images">
+    <div>
+      <p class="lead">I build optical systems that image living blood vessels, in the eye and beyond.</p>
+      <p>PhD student at Photomedicine Labs, University of Waterloo.</p>
+      <p class="fig-note">Above: a photograph of a human retina, and the blood vessels picked out of that same photograph by image processing. Drag to compare. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fundus-photograph-left.jpg">Dr. Stephan Kaut’s eye clinic</a>, CC0.</p>
     </div>
-    <figcaption>The same blood vessels in a mouse iris, seen two ways. OCT shows the structure of the tissue. PARS (photoacoustic remote sensing) shows the blood. The yellow line marks the same large vessel in both. Drag to compare. Images from our lab: Hosseinaee et al., <a href="https://doi.org/10.1038/s41598-021-90776-5">Scientific Reports 11, 11466 (2021)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and aligned.</figcaption>
-  </figure>
+  </div>
 </section>
 
 <section class="about wrap" id="about">
